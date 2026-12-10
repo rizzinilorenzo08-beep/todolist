@@ -1,0 +1,141 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  background-color: #0f172a;
+  color: #e2e8f0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 48px 16px;
+}
+
+main {
+  width: 100%;
+  max-width: 500px;
+  background-color: #1e293b;
+  padding: 28px;
+  border-radius: 16px;
+  border: 1px solid #334155;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.4);
+}
+
+h1 {
+  margin: 0 0 22px;
+  font-size: 1.7rem;
+  font-weight: 700;
+  color: #f8fafc;
+  letter-spacing: -0.02em;
+}
+
+form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+form input[type="text"] {
+  flex: 1;
+  padding: 12px 14px;
+  font-size: 0.95rem;
+  color: #f8fafc;
+  background-color: #0f172a;
+  border: 1px solid #334155;
+  border-radius: 10px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+form input[type="text"]::placeholder {
+  color: #64748b;
+}
+
+form input[type="text"]:focus {
+  border-color: #38bdf8;
+}
+
+form button[type="submit"] {
+  padding: 12px 18px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #0f172a;
+  background-color: #38bdf8;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+form button[type="submit"]:hover {
+  background-color: #7dd3fc;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  background-color: #0f172a;
+  border: 1px solid #334155;
+  border-radius: 10px;
+  transition: border-color 0.2s, opacity 0.2s;
+}
+
+li:hover {
+  border-color: #475569;
+}
+
+.titolo {
+  flex: 1;
+  cursor: pointer;
+  user-select: none;
+  font-size: 1rem;
+}
+
+li.fatto {
+  opacity: 0.6;
+}
+
+li.fatto .titolo {
+  text-decoration: line-through;
+  color: #94a3b8;
+}
+
+.elimina {
+  background: transparent;
+  border: none;
+  color: #f87171;
+  font-size: 1.3rem;
+  line-height: 1;
+  padding: 4px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.elimina:hover {
+  background-color: rgba(248, 113, 113, 0.15);
+  color: #fca5a5;
+}
+
+#info {
+  margin: 0;
+  padding-top: 16px;
+  border-top: 1px solid #334155;
+  font-size: 0.85rem;
+  color: #94a3b8;
+  text-align: right;
+}
